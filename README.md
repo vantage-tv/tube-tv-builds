@@ -2,7 +2,7 @@
 
 Installable APK of tube-tv for Android TV (NVIDIA Shield, Google TV). Personal use only.
 
-**Latest:** 0.2.0
+**Latest:** 0.3.0
 
 Direct download (for the Downloader app on the Shield):
 
