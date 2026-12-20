@@ -1,18 +1,11 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
+  "versionCode": 5,
+  "versionName": "0.4.1",
   "apk": "https://raw.githubusercontent.com/vantage-tv/tube-tv-builds/main/tube-tv.apk",
-  "sha256": "f3e7face3765f01ce9df010206e73c455fb598b52e1f95411759d5533e1b56bf",
-  "size": 80179072,
+  "sha256": "0a2605e83821733cc9af4133424fa5bbd5ad9554f745bba92d5afc9ff2c09e84",
+  "size": 80201012,
   "notes": [
-    "Updates itself from now on",
-    "Voice search: mic key, Voice search chip or the remote's search key",
-    "Search filters and recent searches",
-    "Channel settings: speed, quality, captions, audio, SponsorBlock per channel",
-    "Hide a channel everywhere; search inside a channel",
-    "Previews on focus (Settings, off by default)",
-    "Cast from your phone with a TV code",
-    "Choose what SponsorBlock skips",
-    "Follow teams in Sports"
+    "New app icon and home-screen banner",
+    "The start screen shows the new tube-tv wordmark"
   ]
 }
